@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kripzz - Toko Snack Online</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#FFFFFF;color:#222}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px}
+.badge{display:inline-block;background:#FFF1D6;border:1px solid #FFE0A8;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700}
+h1{font-size:42px;line-height:1.05;margin:14px 0}h2{font-size:32px;line-height:1.15;margin:10px 0}
+p{line-height:1.6;color:#444}.muted{color:#666}
+img{max-width:100%;border-radius:18px;display:block}
+.hero-img{margin:16px 0}.pill{display:inline-block;background:#FFF4E0;border:1px solid #FFE0A8;padding:7px 12px;border-radius:999px;margin:4px 4px 0 0;font-size:13px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{border:1px solid #eee;border-radius:18px;padding:14px;background:#fff}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.chip{display:inline-block;background:#F3F3F3;padding:6px 10px;border-radius:999px;margin:3px;font-size:12px}
+.testi{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.testi figure{min-width:280px;scroll-snap-align:start;margin:0}.testi img{aspect-ratio:9/16;object-fit:cover}
+.products{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+@media(max-width:700px){h1{font-size:34px}.grid2{grid-template-columns:1fr}.products{grid-template-columns:1fr 1fr}}
+.prod{border:1px solid #eee;border-radius:16px;overflow:hidden;cursor:pointer;background:#fff}.prod img{aspect-ratio:16/9;object-fit:cover;border-radius:0}.prod-body{padding:12px}.price{font-weight:800;color:#E85D04}
+.btn{background:#FF7A00;color:#fff;border:0;padding:12px 16px;border-radius:999px;font-weight:800;cursor:pointer;width:100%}
+.btn2{background:#111;color:#fff;border:0;padding:10px 14px;border-radius:999px;cursor:pointer}
+input,select{padding:10px;border:1px solid #ddd;border-radius:12px;width:100%}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}.modal-box{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:16px;max-height:90vh;overflow:auto}
+.qty{display:flex;gap:8px;align-items:center}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid #ddd;background:#fff;font-size:18px}
+.cart-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed #eee}
+.small{font-size:12px;color:#888}
+</style></head>
+<body>
+<div class="wrap">
+<span class="badge">✦ TOKO SNACK ONLINE ✦ 100% ONLINE, NO RIBET-RIBET</span>
+<h1>Laper?<br>Ngemil Dulu<br>Aja, Yuk!</h1>
+<img class="hero-img" src="images/hero-1x1.webp" alt="Kripzz">
+<p>Di Kripzz, snack sehat tapi murah semua kumpul. Ada krupuk, kripik buah, makaroni, sampai brownies kering. Cocok buat stok dapur, temen belajar, atau temen nonton drakor. Kamu pesan, kami yang kirimin sampai depan rumah.</p>
+<div><span class="pill">💰 Harga Anak Kos Friendly</span><span class="pill">🥦 Snack Sehat</span><span class="pill">📦 Produk Baru Terus Nongol</span></div>
+<p class="small">Pesan Online • Dikirim Ke Rumah • Halal • Stok Update Tiap Minggu<br>Krupuk • Kripik Buah • Makaroni • Brownies • + Banyak Lagi</p>
+<p>Scroll ke bawah, kita cerita dulu ya 👇</p>
+</div>
+
+<div class="wrap"><span class="badge">RELATE NGGAK? 🤔</span><h2>Pernah Gini Juga Nggak Sih?</h2><p>Ngemil itu harusnya seneng, bukan was-was. Tapi jujur aja, ini yang sering bikin kita mikir 2x sebelum checkout snack online...</p>
+<div class="grid2"><div class="card"><img src="images/pain-higienis.webp"><h3>Duh, Snack-nya Higienis Nggak Ya?</h3><p>Beli snack online tuh deg-degan. Kemasannya rapat nggak? Dibuatnya bersih nggak? Jangan sampai udah murah, eh malah melempem, kotor, atau bikin perut nggak enak. Apalagi buat anak & keluarga di rumah.</p><span class="chip">Takut nggak higienis • Takut melempem</span></div>
+<div class="card"><img src="images/pain-paket.webp"><h3>Paketnya Aman Sampai Rumah Nggak Ya?</h3><p>Udah semangat checkout, eh paket datang penyok, isinya remuk, atau malah nyasar. Belum lagi ribet harus keluar rumah, nunggu kurir, dan nggak tahu paketnya dipacking beneran aman apa nggak.</p><span class="chip">Takut paket remuk • Takut ribet nungguin kurir</span></div></div>
+<p>Tenang, di Kripzz semua rasa was-was itu kita beresin. Lanjut ke bawah ya 👇<br><span class="small">Catatan: Kripzz adalah toko online yang menjual produk dari berbagai supplier. Kemasan produk tetap asli dari suppliernya.</span></p></div>
+
+<div class="wrap"><span class="badge">SOLUSINYA DI KRIPZZ ✨</span><h2>Pesan Gampang, Bayar Gampang, Sampai Cepat.</h2><p>Udah nggak ada lagi drama was-was. Di Kripzz, semuanya kita bikin semudah jajan di warung sebelah.</p>
+<img src="images/solusi-bayar.webp">
+<h3>Kirimnya Ngebut, Pilihannya Banyak</h3><p>Buat kamu di Kota Malang, bisa SAME DAY — pesan hari ini, snack sampai hari ini juga. Buat luar kota, aman via ekspedisi: JNE, J&T, SPX / Shopee Express, Lion Parcel, dan ekspedisi lainnya. Semua dipacking rapat + bubble wrap biar nggak remuk di jalan.</p>
+<div><span class="chip">SAME DAY • Malang Kota</span><span class="chip">JNE</span><span class="chip">J&T</span><span class="chip">SPX</span><span class="chip">Lion Parcel</span><span class="chip">+ Lainnya</span></div>
+<h3>Bayarnya Bebas, Nggak Ribet</h3><p>Tinggal pilih yang paling enak buat kamu: QRIS — scan langsung beres, E-Wallet — DANA / OVO / GoPay / ShopeePay, Transfer Bank — tinggal transfer, kirim bukti, beres. Nggak perlu ribet, nggak perlu keluar rumah buat bayar.</p>
+<div><span class="chip">QRIS</span><span class="chip">E-Wallet</span><span class="chip">Transfer Bank</span></div>
+<p><b>Pilih snack, pilih jumlah sekalian pilih cara bayarnya dan pengiriman, konfirmasi WA Admin sekalian bayar, tunggu di rumah. Udah, segampang itu.</b></p></div>
+
+<div class="wrap"><span class="badge">KATA MEREKA 💬</span><h2>Kata Mereka Yang Udah Jajan di Kripzz</h2><p>Bukan kata kita, tapi kata chat mereka ke Admin. Geser untuk lihat semua.</p>
+<div class="testi" id="testi">
+<figure><img src="images/testi-1.webp"><figcaption>Rina - Malang - Kripik renyah nagih</figcaption></figure>
+<figure><img src="images/testi-2.webp"><figcaption>Dimas - Sameday Malang super cepat</figcaption></figure>
+<figure><img src="images/testi-3.webp"><figcaption>Bu Sari - Krupuk higienis, anak suka</figcaption></figure>
+<figure><img src="images/testi-4.webp"><figcaption>Aulia - Pesan ulang kedua kali</figcaption></figure>
+<figure><img src="images/testi-5.webp"><figcaption>Fajar - Bayar QRIS gampang</figcaption></figure>
+<figure><img src="images/testi-6.webp"><figcaption>Nia - Paket J&T aman</figcaption></figure>
+<figure><img src="images/testi-7.webp"><figcaption>Intan - Harga murah anak kos</figcaption></figure>
+</div>
+<button class="btn2" onclick="document.getElementById('testi').scrollBy({left:-300,behavior:'smooth'})">← Prev</button>
+<button class="btn2" onclick="document.getElementById('testi').scrollBy({left:300,behavior:'smooth'})">Next →</button>
+</div>
+
+<div class="wrap" style="background:#FFF7E6;border-radius:24px"><h2>Pilih Snack-mu, Yuk! 🛒</h2><p>Semua produk di bawah ini bisa kamu isi / tambah sendiri nanti di kode.</p>
+<div class="products" id="products"></div>
+<p class="small">Cara tambah produk: di file index.html cari PRODUCTS, duplikat 1 baris, ganti foto, nama, harga, deskripsi.</p></div>
+
+<div class="wrap"><h2>Keranjangmu, Yuk Dicek Lagi 🛒</h2><div id="cart"></div>
+<div style="display:grid;gap:10px;max-width:560px">
+<label>Pilihan Pengiriman<select id="ship"></select></label>
+<label>Cara Bayar<select id="pay"></select></label>
+<label>Kode Promo<input id="promo" placeholder="Contoh: HEMAT10"></label>
+<div id="totals"></div>
+<button class="btn" onclick="checkout()">Konfirmasi Pesanan Lewat WA</button>
+<p class="small">Ongkir: konfirmasi admin di WA. Total bayar di atas belum termasuk ongkir.</p>
+</div></div>
+
+<div class="modal" id="modal"><div class="modal-box"><div id="modalContent"></div><button class="btn2" onclick="closeModal()">Tutup</button></div></div>
+
+<script>
+// GANTI NOMOR WA ADMIN DI SINI
+const WA_NUMBER = "628XXXXXXXXX";
+// TAMBAH / EDIT PRODUK DI SINI - copy 1 baris ini
+const PRODUCTS = [
+ {id:1,name:"Krupuk Mbok Biuk",price:15000,desc:"Krupuk gurih renyah, teman makan paling setia.",img:"images/hero-1x1.webp"},
+ {id:2,name:"Kripik Buah Nanas",price:18000,desc:"Manis asam segar dari nanas asli, kriuknya nagih.",img:"images/hero-16x9.webp"},
+ {id:3,name:"Mac Cheese Pedas",price:16000,desc:"Makaroni pedas gurih, sekali coba langsung nagih.",img:"images/solusi-bayar.webp"},
+ {id:4,name:"[NAMA PRODUK BARU]",price:0,desc:"[ISI DESKRIPSI SINGKAT]",img:"images/hero-1x1.webp"},
+ {id:5,name:"[NAMA PRODUK BARU]",price:0,desc:"[ISI DESKRIPSI SINGKAT]",img:"images/hero-1x1.webp"},
+ {id:6,name:"[NAMA PRODUK BARU]",price:0,desc:"[ISI DESKRIPSI SINGKAT]",img:"images/hero-1x1.webp"},
+];
+// ISI PROMO DI SINI
+const PROMOS = [{code:"HEMAT10",type:"percent",value:10}];
+// EDIT PEMBAYARAN DI SINI
+const PAYMENTS = ["QRIS","E-Wallet - DANA","E-Wallet - OVO","E-Wallet - GoPay","Transfer Bank"];
+// EDIT PENGIRIMAN DI SINI - tambah / hapus / ubah baris ini
+const SHIPPING = ["Same Day - Malang Kota","JNE","J&T","SPX","Lion Parcel"];
+let cart = {};
+function rp(n){return "Rp "+n.toLocaleString("id-ID")}
+function renderProducts(){
+ document.getElementById("products").innerHTML = PRODUCTS.map(p=>`<div class="prod" onclick="openModal(${p.id})"><img src="${p.img}"><div class="prod-body"><b>${p.name}</b><div class="price">${p.price?rp(p.price):"Rp [ISI HARGA]"}</div><div class="small">${p.desc}</div></div></div>`).join("");
+ document.getElementById("ship").innerHTML = SHIPPING.map(s=>`<option>${s}</option>`).join("");
+ document.getElementById("pay").innerHTML = PAYMENTS.map(s=>`<option>${s}</option>`).join("");
+}
+let curQty=1, curId=null;
+function openModal(id){curId=id;curQty=1;let p=PRODUCTS.find(x=>x.id===id);
+ document.getElementById("modalContent").innerHTML=`<img src="${p.img}"><h3>${p.name}</h3><div class="price">${rp(p.price)}</div><p>${p.desc}</p><div class="qty"><button onclick="chgQty(-1)">-</button><b id="q">1</b><button onclick="chgQty(1)">+</button></div><br><button class="btn" onclick="addToCart()">Masukkan ke Keranjang</button>`;
+ document.getElementById("modal").classList.add("open");}
+function chgQty(d){curQty=Math.max(1,curQty+d);document.getElementById("q").textContent=curQty}
+function closeModal(){document.getElementById("modal").classList.remove("open")}
+function addToCart(){cart[curId]=(cart[curId]||0)+curQty;closeModal();renderCart()}
+function renderCart(){
+ let el=document.getElementById("cart"); let items=Object.entries(cart);
+ if(!items.length){el.innerHTML="<p>Keranjangmu masih kosong, pilih snack di atas dulu ya.</p>"}
+ else{el.innerHTML=items.map(([id,q])=>{let p=PRODUCTS.find(x=>x.id==id);return `<div class="cart-row"><span>${p.name} x ${q}</span><span>${rp(p.price*q)} <button onclick="delItem(${id})">Hapus</button></span></div>`}).join("")}
+ let sub=items.reduce((s,[id,q])=>s+PRODUCTS.find(x=>x.id==id).price*q,0);
+ let code=document.getElementById("promo")?.value?.trim().toUpperCase()||""; let promo=PROMOS.find(x=>x.code===code); let disc=promo?Math.round(sub*promo.value/100):0;
+ document.getElementById("totals").innerHTML=`<div>Subtotal: ${rp(sub)}</div><div>Ongkir: konfirmasi admin di WA</div><div>Promo: -${rp(disc)}</div><b>Total bayar (belum ongkir): ${rp(sub-disc)}</b>`;
+}
+function delItem(id){delete cart[id];renderCart()}
+document.getElementById("promo")?.addEventListener("input",renderCart);
+function checkout(){
+ let items=Object.entries(cart); if(!items.length){alert("Keranjang masih kosong");return}
+ let sub=items.reduce((s,[id,q])=>s+PRODUCTS.find(x=>x.id==id).price*q,0);
+ let code=document.getElementById("promo").value.trim().toUpperCase(); let promo=PROMOS.find(x=>x.code===code); let disc=promo?Math.round(sub*promo.value/100):0;
+ let msg="Halo Admin Kripzz, saya mau pesan:\n"+items.map(([id,q])=>{let p=PRODUCTS.find(x=>x.id==id);return `- ${p.name} x ${q} = ${rp(p.price*q)}`}).join("\n")+`\nSubtotal: ${rp(sub)}\nPromo ${code||"-"}: -${rp(disc)}\nTotal (belum ongkir): ${rp(sub-disc)}\nPengiriman: ${document.getElementById("ship").value}\nBayar: ${document.getElementById("pay").value}\nOngkir: konfirmasi admin di WA`;
+ window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+}
+renderProducts();renderCart();
+</script>
+</body></html>
