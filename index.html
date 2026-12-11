@@ -3,50 +3,64 @@
 <title>Kripzz - Toko Snack Online</title>
 <link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* ===== EDIT FONT DI SINI SAJA ===== */
+/* ===== SEMUA PENGATURAN FONT DI SINI - EDIT DI SINI SAJA ===== */
 :root{
   --font-judul: 'Sour Gummy', sans-serif;
   --font-teks: 'Nunito', sans-serif;
-  --size-judul-besar: 44px;
-  --size-judul-section: 38px;
-  --size-subjudul: 27px;
-  --size-teks: 24px;
-  --size-teks-kecil: 19px;
+  /* 1. JUDUL HERO - KHUSUS "Laper? Ngemil Dulu Aja, Yuk!" - tidak ngaruh ke judul lain */
+  --size-judul-hero: 48px;
+  /* 2. JUDUL SECTION LAIN - misal "Pernah Gini Juga", "Pilih Snack-mu" */
+  --size-judul-section: 32px;
+  --size-subjudul: 19px;
+  --size-teks: 16px;
+  --size-teks-kecil: 12px;
+  /* 3. BUBBLE - teks di dalam bubble / pil / chip: Harga Anak Kos, Snack Sehat, dll */
+  --font-bubble: 'Nunito', sans-serif;
+  --size-bubble: 15px;
+  /* 4. TOMBOL CTA */
+  --size-tombol-cta: 20px;
+  /* 5. PILIHAN PENGIRIMAN / CARA BAYAR / KODE PROMO - isi dropdown + inputnya */
+  --size-pilihan: 17px;
+  /* 6. TOTALAN - Subtotal, Ongkir, Promo, Total bayar */
+  --size-totalan: 17px;
+  --jarak-totalan: 12px;
 }
-/* CARA PAKAI FONT DARI daFont, contoh Spooky Pumpkins:
-   1. Download di daFont, ekstrak, dapat file .ttf
-   2. Upload file .ttf itu ke folder fonts/ di GitHub
-   3. Hapus tanda /* dan */ di blok bawah ini, dan ganti --font-judul di atas jadi 'Spooky Pumpkins'
-*/
+/* daFont contoh Spooky Pumpkins - hapus /* dan */ di bawah ini kalau mau pakai */
 /*
-@font-face{
-  font-family: 'Spooky Pumpkins';
-  src: url('fonts/spooky-pumpkins.ttf') format('truetype');
-}
+@font-face{ font-family: 'Spooky Pumpkins'; src: url('fonts/spooky-pumpkins.ttf') format('truetype'); }
 */
 /* =================================== */
 *{box-sizing:border-box}body{margin:0;font-family:var(--font-teks);font-size:var(--size-teks);background:#FFFFFF;color:#222}
 .wrap{max-width:1080px;margin:0 auto;padding:24px 16px}
-.badge{display:inline-block;background:#FFF1D6;border:1px solid #FFE0A8;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;font-family:var(--font-judul)}
-h1{font-family:var(--font-judul);font-size:var(--size-judul-besar);line-height:1.05;margin:14px 0}
+.badge{display:inline-block;background:#FFF1D6;border:1px solid #FFE0A8;padding:6px 12px;border-radius:999px;font-size:var(--size-bubble);font-weight:700;font-family:var(--font-bubble)}
+h1{font-family:var(--font-judul);font-size:var(--size-judul-hero);line-height:1.05;margin:14px 0}
 h2{font-family:var(--font-judul);font-size:var(--size-judul-section);line-height:1.15;margin:10px 0}
 h3{font-family:var(--font-judul);font-size:var(--size-subjudul)}
 p{line-height:1.6;color:#444}.muted{color:#666}
 img{max-width:100%;border-radius:18px;display:block}
-.hero-img{margin:16px 0}.pill{display:inline-block;background:#FFF4E0;border:1px solid #FFE0A8;padding:7px 12px;border-radius:999px;margin:4px 4px 0 0;font-size:13px}
+.hero-img{margin:16px 0}
+/* BUBBLE / PIL - ini elemen bubble-nya */
+.pill{display:inline-block;background:#FFF4E0;border:1px solid #FFE0A8;padding:8px 14px;border-radius:999px;margin:4px 4px 0 0;font-size:var(--size-bubble);font-family:var(--font-bubble);font-weight:700}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{border:1px solid #eee;border-radius:18px;padding:14px;background:#fff}
 .card img{aspect-ratio:16/9;object-fit:cover;width:100%}
-.chip{display:inline-block;background:#F3F3F3;padding:6px 10px;border-radius:999px;margin:3px;font-size:12px}
+/* CHIP juga bubble - sama pengaturannya */
+.chip{display:inline-block;background:#F3F3F3;padding:7px 12px;border-radius:999px;margin:3px;font-size:var(--size-bubble);font-family:var(--font-bubble);font-weight:600}
 .testi{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.testi figure{min-width:280px;scroll-snap-align:start;margin:0}.testi img{aspect-ratio:9/16;object-fit:cover}
 .products{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
-@media(max-width:700px){h1{font-size:34px}.grid2{grid-template-columns:1fr}.products{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){h1{font-size:38px}.grid2{grid-template-columns:1fr}.products{grid-template-columns:1fr 1fr}}
 .prod{border:1px solid #eee;border-radius:16px;overflow:hidden;cursor:pointer;background:#fff}.prod img{aspect-ratio:16/9;object-fit:cover;border-radius:0}.prod-body{padding:12px}.price{font-weight:800;color:#E85D04}
-.btn{background:#FF7A00;color:#fff;border:0;padding:12px 16px;border-radius:999px;font-weight:800;cursor:pointer;width:100%;font-family:var(--font-judul)}
-.btn2{background:#111;color:#fff;border:0;padding:10px 14px;border-radius:999px;cursor:pointer}
-input,select{padding:10px;border:1px solid #ddd;border-radius:12px;width:100%;font-family:var(--font-teks)}
+.btn{background:#FF7A00;color:#fff;border:0;padding:16px 18px;border-radius:999px;font-weight:800;cursor:pointer;width:100%;font-family:var(--font-judul);font-size:var(--size-tombol-cta)}
+.btn2{background:#111;color:#fff;border:0;padding:10px 14px;border-radius:999px;cursor:pointer;font-family:var(--font-bubble);font-size:var(--size-bubble)}
+input,select{padding:12px;border:1px solid #ddd;border-radius:12px;width:100%;font-family:var(--font-teks)}
+/* PILIHAN PENGIRIMAN / CARA BAYAR / KODE PROMO - atur di sini */
+label{font-size:var(--size-pilihan);font-weight:700;display:block}
+#ship,#pay,#promo{font-size:var(--size-pilihan);padding:14px}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}.modal-box{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:16px;max-height:90vh;overflow:auto}
 .qty{display:flex;gap:8px;align-items:center}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid #ddd;background:#fff;font-size:18px}
 .cart-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed #eee}
+/* TOTALAN - spasi antar baris diatur di --jarak-totalan */
+#totals{display:grid;gap:var(--jarak-totalan);font-size:var(--size-totalan);line-height:1.7;margin:14px 0;padding:14px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
+#totals b{font-size:18px}
 .small{font-size:var(--size-teks-kecil);color:#888}
 </style></head>
 <body>
