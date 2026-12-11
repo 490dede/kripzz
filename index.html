@@ -3,47 +3,42 @@
 <title>Kripzz - Toko Snack Online</title>
 <link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* ===== SEMUA PENGATURAN FONT DI SINI - EDIT DI SINI SAJA ===== */
 :root{
   --font-judul: 'Sour Gummy', sans-serif;
   --font-teks: 'Nunito', sans-serif;
-  /* 1. JUDUL HERO - KHUSUS "Laper? Ngemil Dulu Aja, Yuk!" - tidak ngaruh ke judul lain */
-  --size-judul-hero: 53px;
-  /* 2. JUDUL SECTION LAIN - misal "Pernah Gini Juga", "Pilih Snack-mu" */
-  --size-judul-section: 32px;
-  --size-subjudul: 19px;
-  --size-teks: 16px;
-  --size-teks-kecil: 12px;
-  /* 3. BUBBLE - teks di dalam bubble / pil / chip: Harga Anak Kos, Snack Sehat, dll */
+  --size-judul-hero: 59px;
+  --size-judul-section: 44px;
+  --size-subjudul: 38px;
+  --size-teks: 19px;
+  --size-teks-kecil: 17px;
   --font-bubble: 'Nunito', sans-serif;
-  --size-bubble: 18px;
-  /* 4. TOMBOL CTA */
+  --size-bubble: 17px;
   --size-tombol-cta: 24px;
-  /* 5. PILIHAN PENGIRIMAN / CARA BAYAR / KODE PROMO - isi dropdown + inputnya */
-  --size-pilihan: 19px;
-  /* 6. TOTALAN - Subtotal, Ongkir, Promo, Total bayar */
-  --size-totalan: 17px;
-  --jarak-totalan: 17px;
+  --size-pilihan: 22px;
+  --size-totalan: 22px;
+  --jarak-totalan: 16px;
+  /* TEKS DESKRIPSI UMUM - semua paragraf deskripsi pakai ini */
+  --font-deskripsi: 'Nunito', sans-serif;
+  --size-deskripsi: 19px;
+  /* DESKRIPSI HOOK - teks pendek di bawah gambar hook */
+  --font-deskripsi-hook: 'Nunito', sans-serif;
+  --size-deskripsi-hook: 17px;
 }
-/* daFont contoh Spooky Pumpkins - hapus /* dan */ di bawah ini kalau mau pakai */
 /*
 @font-face{ font-family: 'Spooky Pumpkins'; src: url('fonts/spooky-pumpkins.ttf') format('truetype'); }
 */
-/* =================================== */
 *{box-sizing:border-box}body{margin:0;font-family:var(--font-teks);font-size:var(--size-teks);background:#FFFFFF;color:#222}
 .wrap{max-width:1080px;margin:0 auto;padding:24px 16px}
 .badge{display:inline-block;background:#FFF1D6;border:1px solid #FFE0A8;padding:6px 12px;border-radius:999px;font-size:var(--size-bubble);font-weight:700;font-family:var(--font-bubble)}
 h1{font-family:var(--font-judul);font-size:var(--size-judul-hero);line-height:1.05;margin:14px 0}
 h2{font-family:var(--font-judul);font-size:var(--size-judul-section);line-height:1.15;margin:10px 0}
 h3{font-family:var(--font-judul);font-size:var(--size-subjudul)}
-p{line-height:1.6;color:#444}.muted{color:#666}
+p{line-height:1.6;color:#444;font-family:var(--font-deskripsi);font-size:var(--size-deskripsi)}.muted{color:#666}
 img{max-width:100%;border-radius:18px;display:block}
 .hero-img{margin:16px 0}
-/* BUBBLE / PIL - ini elemen bubble-nya */
 .pill{display:inline-block;background:#FFF4E0;border:1px solid #FFE0A8;padding:8px 14px;border-radius:999px;margin:4px 4px 0 0;font-size:var(--size-bubble);font-family:var(--font-bubble);font-weight:700}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{border:1px solid #eee;border-radius:18px;padding:14px;background:#fff}
 .card img{aspect-ratio:16/9;object-fit:cover;width:100%}
-/* CHIP juga bubble - sama pengaturannya */
 .chip{display:inline-block;background:#F3F3F3;padding:7px 12px;border-radius:999px;margin:3px;font-size:var(--size-bubble);font-family:var(--font-bubble);font-weight:600}
 .testi{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.testi figure{min-width:280px;scroll-snap-align:start;margin:0}.testi img{aspect-ratio:9/16;object-fit:cover}
 .products{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
@@ -52,22 +47,48 @@ img{max-width:100%;border-radius:18px;display:block}
 .btn{background:#FF7A00;color:#fff;border:0;padding:16px 18px;border-radius:999px;font-weight:800;cursor:pointer;width:100%;font-family:var(--font-judul);font-size:var(--size-tombol-cta)}
 .btn2{background:#111;color:#fff;border:0;padding:10px 14px;border-radius:999px;cursor:pointer;font-family:var(--font-bubble);font-size:var(--size-bubble)}
 input,select{padding:12px;border:1px solid #ddd;border-radius:12px;width:100%;font-family:var(--font-teks)}
-/* PILIHAN PENGIRIMAN / CARA BAYAR / KODE PROMO - atur di sini */
 label{font-size:var(--size-pilihan);font-weight:700;display:block}
 #ship,#pay,#promo{font-size:var(--size-pilihan);padding:14px}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}.modal-box{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:16px;max-height:90vh;overflow:auto}
 .qty{display:flex;gap:8px;align-items:center}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid #ddd;background:#fff;font-size:18px}
 .cart-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed #eee}
-/* TOTALAN - spasi antar baris diatur di --jarak-totalan */
 #totals{display:grid;gap:var(--jarak-totalan);font-size:var(--size-totalan);line-height:1.7;margin:14px 0;padding:14px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
 #totals b{font-size:18px}
 .small{font-size:var(--size-teks-kecil);color:#888}
+/* HOOK GALLERY - gambar hook 1,2,3 + deskripsi pendeknya */
+.hook-gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.hook-item{margin:0}
+.hook-item img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.hook-desc{font-family:var(--font-deskripsi-hook);font-size:var(--size-deskripsi-hook);line-height:1.6;color:#444;margin:8px 0 0;text-align:center}
+@media(max-width:700px){.hook-gallery{grid-template-columns:1fr}}
 </style></head>
 <body>
 <div class="wrap">
 <span class="badge">✦ TOKO SNACK ONLINE ✦ 100% ONLINE, NO RIBET-RIBET</span>
 <h1>Laper?<br>Ngemil Dulu<br>Aja, Yuk!</h1>
-<img class="hero-img" src="images/hero-1x1.webp" alt="Kripzz">
+<!-- ===== GAMBAR HOOK - TAMBAH DI SINI ===== -->
+<!-- Gambar Hook 1 sudah ada. Untuk tambah Hook 2 / 3, copy 1 blok <figure> di bawah ini, paste di bawahnya, ganti nama file + teksnya -->
+<div class="hook-gallery">
+  <figure class="hook-item">
+    <img src="images/hero-1x1.webp" alt="Kripzz">
+    <p class="hook-desc">Snack sehat, harga anak kos. Stok dapur aman, ngemil tenang.</p>
+  </figure>
+  <!-- CONTOH HOOK 2 - hapus tanda <!-- dan --> kalau mau dipakai, atau copy blok ini -->
+  <!--
+  <figure class="hook-item">
+    <img src="images/hook-2.webp" alt="Hook 2">
+    <p class="hook-desc">[ISI DESKRIPSI PENDEK HOOK 2 DI SINI]</p>
+  </figure>
+  -->
+  <!-- CONTOH HOOK 3 - copy blok di atas untuk Hook 3 -->
+  <!--
+  <figure class="hook-item">
+    <img src="images/hook-3.webp" alt="Hook 3">
+    <p class="hook-desc">[ISI DESKRIPSI PENDEK HOOK 3 DI SINI]</p>
+  </figure>
+  -->
+</div>
+<!-- ===== AKHIR GAMBAR HOOK ===== -->
 <p>Di Kripzz, snack sehat tapi murah semua kumpul. Ada krupuk, kripik buah, makaroni, sampai brownies kering. Cocok buat stok dapur, temen belajar, atau temen nonton drakor. Kamu pesan, kami yang kirimin sampai depan rumah.</p>
 <div><span class="pill">💰 Harga Anak Kos Friendly</span><span class="pill">🥦 Snack Sehat</span><span class="pill">📦 Produk Baru Terus Nongol</span></div>
 <p class="small">Pesan Online • Dikirim Ke Rumah • Halal • Stok Update Tiap Minggu<br>Krupuk • Kripik Buah • Makaroni • Brownies • + Banyak Lagi</p>
