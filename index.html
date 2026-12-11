@@ -1,11 +1,25 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kripzz - Toko Snack Online</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#FFFFFF;color:#222}
+/* ===== EDIT FONT DI SINI SAJA ===== */
+:root{
+  --font-judul: 'Poppins', sans-serif; /* Ganti jenis font judul */
+  --font-teks: 'Nunito', sans-serif;   /* Ganti jenis font teks */
+  --size-judul-besar: 42px; /* Judul utama "Laper? Ngemil Dulu" */
+  --size-judul-section: 32px; /* Judul tiap section */
+  --size-subjudul: 19px; /* Sub judul di dalam kartu */
+  --size-teks: 16px; /* Semua teks biasa */
+  --size-teks-kecil: 12px; /* Teks kecil */
+}
+/* =================================== */
+*{box-sizing:border-box}body{margin:0;font-family:var(--font-teks);font-size:var(--size-teks);background:#FFFFFF;color:#222}
 .wrap{max-width:1080px;margin:0 auto;padding:24px 16px}
-.badge{display:inline-block;background:#FFF1D6;border:1px solid #FFE0A8;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700}
-h1{font-size:42px;line-height:1.05;margin:14px 0}h2{font-size:32px;line-height:1.15;margin:10px 0}
+.badge{display:inline-block;background:#FFF1D6;border:1px solid #FFE0A8;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;font-family:var(--font-judul)}
+h1{font-family:var(--font-judul);font-size:var(--size-judul-besar);line-height:1.05;margin:14px 0}
+h2{font-family:var(--font-judul);font-size:var(--size-judul-section);line-height:1.15;margin:10px 0}
+h3{font-family:var(--font-judul);font-size:var(--size-subjudul)}
 p{line-height:1.6;color:#444}.muted{color:#666}
 img{max-width:100%;border-radius:18px;display:block}
 .hero-img{margin:16px 0}.pill{display:inline-block;background:#FFF4E0;border:1px solid #FFE0A8;padding:7px 12px;border-radius:999px;margin:4px 4px 0 0;font-size:13px}
@@ -16,13 +30,13 @@ img{max-width:100%;border-radius:18px;display:block}
 .products{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
 @media(max-width:700px){h1{font-size:34px}.grid2{grid-template-columns:1fr}.products{grid-template-columns:1fr 1fr}}
 .prod{border:1px solid #eee;border-radius:16px;overflow:hidden;cursor:pointer;background:#fff}.prod img{aspect-ratio:16/9;object-fit:cover;border-radius:0}.prod-body{padding:12px}.price{font-weight:800;color:#E85D04}
-.btn{background:#FF7A00;color:#fff;border:0;padding:12px 16px;border-radius:999px;font-weight:800;cursor:pointer;width:100%}
+.btn{background:#FF7A00;color:#fff;border:0;padding:12px 16px;border-radius:999px;font-weight:800;cursor:pointer;width:100%;font-family:var(--font-judul)}
 .btn2{background:#111;color:#fff;border:0;padding:10px 14px;border-radius:999px;cursor:pointer}
-input,select{padding:10px;border:1px solid #ddd;border-radius:12px;width:100%}
+input,select{padding:10px;border:1px solid #ddd;border-radius:12px;width:100%;font-family:var(--font-teks)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}.modal-box{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:16px;max-height:90vh;overflow:auto}
 .qty{display:flex;gap:8px;align-items:center}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid #ddd;background:#fff;font-size:18px}
 .cart-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed #eee}
-.small{font-size:12px;color:#888}
+.small{font-size:var(--size-teks-kecil);color:#888}
 </style></head>
 <body>
 <div class="wrap">
