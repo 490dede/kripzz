@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kripzz - Toko Snack Online</title>
+<link rel="icon" href="images/hero-1x1.webp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kripzz - Laper? Ngemil Dulu Aja, Yuk!">
+<meta property="og:description" content="Snack sehat, harga anak kos. Pesan online, dikirim ke rumah.">
+<meta property="og:image" content="images/hero-1x1.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="images/hero-1x1.webp">
 <link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <script>window.META_PIXEL_ID="GANTI_ID_PIXEL_KAMU";if(window.META_PIXEL_ID!=="GANTI_ID_PIXEL_KAMU"){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init",window.META_PIXEL_ID);fbq("track","PageView");}else{window.fbq=window.fbq||function(){};}</script>
 <style>
@@ -8,28 +15,28 @@
   --font-judul: 'Sour Gummy', sans-serif;
   --font-teks: 'Nunito', sans-serif;
   --size-judul-hero: 48px;
-  --size-judul-hero-hp: 52px; /* UKURAN JUDUL DI HP - ini yang mengatur HP */
-  --size-judul-section: 38px;
-  --size-subjudul: 27px;
-  --size-teks: 22px;
-  --size-teks-kecil: 17px;
+  --size-judul-hero-hp: 34px;
+  --size-judul-section: 32px;
+  --size-subjudul: 19px;
+  --size-teks: 16px;
+  --size-teks-kecil: 12px;
   --font-bubble: 'Nunito', sans-serif;
-  --size-bubble: 17px;
-  --warna-tombol-cta: #93651b; /* WARNA TOMBOL CTA */
-  --warna-teks-tombol-cta: #faf9e0;
+  --size-bubble: 15px;
+  --warna-tombol-cta: #FF7A00;
+  --warna-teks-tombol-cta: #FFFFFF;
   --font-tombol-cta: 'Sour Gummy', sans-serif;
-  --size-tombol-cta: 24px;
-  --size-pilihan: 21px;
-  --size-totalan: 21px;
-  --warna-bg-produk: #ecf1f2; /* BACKGROUND SECTION PRODUK */
-  --warna-bg-keranjang: #fbfae0; /* BACKGROUND SECTION KERANJANG */
-  --jarak-totalan: 17px;
+  --size-tombol-cta: 20px;
+  --size-pilihan: 17px;
+  --size-totalan: 17px;
+  --warna-bg-produk: #FFF7E6;
+  --warna-bg-keranjang: #FFFFFF;
+  --jarak-totalan: 12px;
   /* TEKS DESKRIPSI UMUM - semua paragraf deskripsi pakai ini */
   --font-deskripsi: 'Nunito', sans-serif;
-  --size-deskripsi: 21px;
+  --size-deskripsi: 16px;
   /* DESKRIPSI HOOK - teks pendek di bawah gambar hook */
   --font-deskripsi-hook: 'Nunito', sans-serif;
-  --size-deskripsi-hook: 17px;
+  --size-deskripsi-hook: 15px;
 }
 /*
 @font-face{ font-family: 'Spooky Pumpkins'; src: url('fonts/spooky-pumpkins.ttf') format('truetype'); }
@@ -68,6 +75,7 @@ label{font-size:var(--size-pilihan);font-weight:700;display:block}
 .hook-item img{width:100%;aspect-ratio:1/1;object-fit:cover}
 .hook-desc{font-family:var(--font-deskripsi-hook);font-size:var(--size-deskripsi-hook);line-height:1.6;color:#444;margin:8px 0 0;text-align:center}
 @media(max-width:700px){.hook-gallery{grid-template-columns:1fr}}
+.slider{position:relative;overflow:hidden;border-radius:14px}.slides{display:flex;transition:transform .35s ease}.slides img{width:100%;flex:0 0 100%;aspect-ratio:16/9;object-fit:cover;border-radius:0}.slide-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.55);color:#fff;border:0;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}.slide-btn.l{left:8px}.slide-btn.r{right:8px}.dots{display:flex;gap:6px;justify-content:center;margin:8px 0}.dots i{width:8px;height:8px;border-radius:50%;background:#ddd;display:block}.dots i.on{background:#FF7A00}.share-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.share-row button{border:1px solid #eee;background:#FFF7E6;padding:9px 12px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer}.social-box{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.social-card{border:1px solid #eee;border-radius:16px;padding:14px;text-align:center;background:#fff}.social-card b{font-size:28px;display:block}.yt-wrap{position:relative;padding-top:56.25%;margin:10px 0 0;border-radius:14px;overflow:hidden;background:#000}.yt-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style></head>
 <body>
 <div class="wrap">
@@ -80,7 +88,7 @@ label{font-size:var(--size-pilihan);font-weight:700;display:block}
     <img src="images/hero-1x1.webp" alt="Kripzz">
     <p class="hook-desc">Snack sehat, harga anak kos. Stok dapur aman, ngemil tenang.</p>
   </figure>
-  <!-- CONTOH HOOK 2 - hapus tanda <!-- dan --> hai, selamat datang  -->
+  <!-- CONTOH HOOK 2 - hapus tanda <!-- dan --> kalau mau dipakai, atau copy blok ini -->
   <!--
   <figure class="hook-item">
     <img src="images/hook-2.webp" alt="Hook 2">
@@ -103,9 +111,9 @@ label{font-size:var(--size-pilihan);font-weight:700;display:block}
 </div>
 
 <div class="wrap"><span class="badge">RELATE NGGAK? 🤔</span><h2>Pernah Gini Juga Nggak Sih?</h2><p>Ngemil itu harusnya seneng, bukan was-was. Tapi jujur aja, ini yang sering bikin kita mikir 2x sebelum checkout snack online...</p>
-<div class="grid2"><div class="card"><img src="images/pain-higienis.webp"><h3>Duh, Snack-nya Higienis Nggak Ya?</h3><p>Beli snack online tuh deg-degan. Kemasannya rapat nggak? Dibuatnya bersih nggak? Jangan sampai udah murah, eh malah melempem, kotor, atau bikin perut nggak enak. Apalagi buat bareng bareng sama teman& keluarga.</p><span class="chip">Takut nggak higienis • Takut melempem</span></div>
+<div class="grid2"><div class="card"><img src="images/pain-higienis.webp"><h3>Duh, Snack-nya Higienis Nggak Ya?</h3><p>Beli snack online tuh deg-degan. Kemasannya rapat nggak? Dibuatnya bersih nggak? Jangan sampai udah murah, eh malah melempem, kotor, atau bikin perut nggak enak. Apalagi buat anak & keluarga di rumah.</p><span class="chip">Takut nggak higienis • Takut melempem</span></div>
 <div class="card"><img src="images/pain-paket.webp"><h3>Paketnya Aman Sampai Rumah Nggak Ya?</h3><p>Udah semangat checkout, eh paket datang penyok, isinya remuk, atau malah nyasar. Belum lagi ribet harus keluar rumah, nunggu kurir, dan nggak tahu paketnya dipacking beneran aman apa nggak.</p><span class="chip">Takut paket remuk • Takut ribet nungguin kurir</span></div></div>
-<p>Tenang, di Kripzz semua rasa was-was itu kita beresin. Lanjut ke bawah ya 👇<br><span class="small">Catatan: Kripzz adalah toko online yang menjual produk langsung dari berbagai supplier. Kemasan produk tetap asli dari suppliernya.</span></p></div>
+<p>Tenang, di Kripzz semua rasa was-was itu kita beresin. Lanjut ke bawah ya 👇<br><span class="small">Catatan: Kripzz adalah toko online yang menjual produk dari berbagai supplier. Kemasan produk tetap asli dari suppliernya.</span></p></div>
 
 <div class="wrap"><span class="badge">SOLUSINYA DI KRIPZZ ✨</span><h2>Pesan Gampang, Bayar Gampang, Sampai Cepat.</h2><p>Udah nggak ada lagi drama was-was. Di Kripzz, semuanya kita bikin semudah jajan di warung sebelah.</p>
 <img src="images/solusi-bayar.webp">
@@ -129,9 +137,10 @@ label{font-size:var(--size-pilihan);font-weight:700;display:block}
 <button class="btn2" onclick="document.getElementById('testi').scrollBy({left:300,behavior:'smooth'})">Next →</button>
 </div>
 
+<div class="wrap" style="background:#FFF7E6;border-radius:24px"><h2>Udah Banyak Yang Mampir, Yuk Ikutan! 👀</h2><p>Angka di bawah ini dihitung dari pengunjung & klik WA di halaman ini. Angka resmi Pixel / iklan tetap cek di Meta Ads Manager.</p><div class="social-box"><div class="social-card"><b id="countView">0</b><span>👀 Telah dilihat <span id="countView2">0</span> kali</span></div><div class="social-card"><b id="countWA">0</b><span>💬 <span id="countWA2">0</span> kali pesan WA</span></div></div><p><b>Bagikan Kripzz ke temanmu:</b></p><div class="share-row"><button onclick="sharePage('wa')">WhatsApp</button><button onclick="sharePage('fb')">Facebook</button><button onclick="sharePage('x')">X / Twitter</button><button onclick="sharePage('tg')">Telegram</button><button onclick="sharePage('copy')">Salin Link</button><button onclick="sharePage('native')">Bagikan Lainnya</button></div></div>
 <div class="wrap" style="background:var(--warna-bg-produk);border-radius:24px"><h2>Pilih Snack-mu, Yuk! 🛒</h2><p>Semua produk di bawah ini bisa kamu isi / tambah sendiri nanti di kode.</p>
 <div class="products" id="products"></div>
-<p class="small">kamu bisa banget masukin beragam pesenan ke keranjang, berapapun jumlahnya, aman.</p></div>
+<p class="small">Cara tambah produk: di file index.html cari PRODUCTS, duplikat 1 baris, ganti foto, nama, harga, deskripsi.</p></div>
 
 <div class="wrap" style="background:var(--warna-bg-keranjang);border-radius:24px"><h2>Keranjangmu, Yuk Dicek Lagi 🛒</h2><div id="cart"></div>
 <div style="display:grid;gap:10px;max-width:560px">
@@ -149,8 +158,9 @@ label{font-size:var(--size-pilihan);font-weight:700;display:block}
 // GANTI NOMOR WA ADMIN DI SINI
 const WA_NUMBER = "628XXXXXXXXX";
 // TAMBAH / EDIT PRODUK DI SINI - copy 1 baris ini
+<!-- SLIDING: tambah imgs:["images/foto1.webp","images/foto2.webp"] | VIDEO: tambah youtube:"ID_VIDEO" atau youtube:"https://youtu.be/ID_VIDEO". Kalau youtube:"" / tidak diisi, player otomatis hilang. -->
 const PRODUCTS = [
- {id:1,name:"Kripik Bakso Mbok Biuk 100gr",price:22000,desc:"gurih renyah bakso asli, bakso asli teman paling setia.",img:"images/hero-1x1.webp"},
+ {id:1,name:"Krupuk Mbok Biuk",price:15000,desc:"Krupuk gurih renyah, teman makan paling setia.",img:"images/hero-1x1.webp",imgs:["images/hero-1x1.webp","images/hero-16x9.webp","images/pain-higienis.webp"],youtube:""},
  {id:2,name:"Kripik Buah Nanas",price:18000,desc:"Manis asam segar dari nanas asli, kriuknya nagih.",img:"images/hero-16x9.webp"},
  {id:3,name:"Mac Cheese Pedas",price:16000,desc:"Makaroni pedas gurih, sekali coba langsung nagih.",img:"images/solusi-bayar.webp"},
  {id:4,name:"[NAMA PRODUK BARU]",price:0,desc:"[ISI DESKRIPSI SINGKAT]",img:"images/hero-1x1.webp"},
@@ -158,12 +168,12 @@ const PRODUCTS = [
  {id:6,name:"[NAMA PRODUK BARU]",price:0,desc:"[ISI DESKRIPSI SINGKAT]",img:"images/hero-1x1.webp"},
 ];
 // ISI PROMO DI SINI
-const PROMOS = [{code:"HEMAT10",type:"percent",value:10,active:true}]; // ubah active:false untuk pause promo
+const PROMOS = [{code:"HEMAT10",type:"percent",value:10,active:true}];
 // EDIT PEMBAYARAN DI SINI
 const PAYMENTS = ["QRIS","E-Wallet - DANA","E-Wallet - OVO","E-Wallet - GoPay","Transfer Bank"];
 // EDIT PENGIRIMAN DI SINI - tambah / hapus / ubah baris ini
 const SHIPPING = ["Same Day - Malang Kota","JNE","J&T","SPX","Lion Parcel"];
-let cart = {};
+let cart = {};let curSlide=0;
 function rp(n){return "Rp "+n.toLocaleString("id-ID")}
 function renderProducts(){
  document.getElementById("products").innerHTML = PRODUCTS.map(p=>`<div class="prod" onclick="openModal(${p.id})"><img src="${p.img}"><div class="prod-body"><b>${p.name}</b><div class="price">${p.price?rp(p.price):"Rp [ISI HARGA]"}</div><div class="small">${p.desc}</div></div></div>`).join("");
@@ -171,10 +181,7 @@ function renderProducts(){
  document.getElementById("pay").innerHTML = PAYMENTS.map(s=>`<option>${s}</option>`).join("");
 }
 let curQty=1, curId=null;
-function openModal(id){curId=id;curQty=1;let p=PRODUCTS.find(x=>x.id===id);
- document.getElementById("modalContent").innerHTML=`<img src="${p.img}"><h3>${p.name}</h3><div class="price">${rp(p.price)}</div><p>${p.desc}</p><div class="qty"><button onclick="chgQty(-1)">-</button><b id="q">1</b><button onclick="chgQty(1)">+</button></div><br><button class="btn" onclick="addToCart()">Masukkan ke Keranjang</button>`;
- document.getElementById("modal").classList.add("open");}
-function chgQty(d){curQty=Math.max(1,curQty+d);document.getElementById("q").textContent=curQty}
+function openModal(id){curId=id;curQty=1;curSlide=0;let p=PRODUCTS.find(x=>x.id===id);let gallery=(p.imgs&&p.imgs.length?p.imgs:[p.img]);let slides=gallery.map(s=>`<img src="${s}" alt="${p.name}">`).join("");let dots=gallery.map((_,i)=>`<i class="${i==0?"on":""}" onclick="goSlide(${i})"></i>`).join("");let yid="";if(p.youtube){let u=String(p.youtube).trim();if(u.includes("v="))yid=u.split("v=")[1].split("&")[0];else if(u.includes("youtu.be/"))yid=u.split("youtu.be/")[1].split("?")[0].split("/")[0];else if(u.includes("/shorts/"))yid=u.split("/shorts/")[1].split("?")[0].split("/")[0];else if(u.includes("embed/"))yid=u.split("embed/")[1].split("?")[0].split("/")[0];else yid=u;}let yt=yid?`<div class="yt-wrap"><iframe src="https://www.youtube.com/embed/${yid}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`:"";document.getElementById("modalContent").innerHTML=`<div class="slider"><div class="slides" id="slides">${slides}</div>${gallery.length>1?`<button class="slide-btn l" onclick="moveSlide(-1)">‹</button><button class="slide-btn r" onclick="moveSlide(1)">›</button>`:""}</div><div class="dots">${dots}</div>${yt}<h3>${p.name}</h3><div class="price">${rp(p.price)}</div><p>${p.desc}</p><p><b>Bagikan produk ini:</b></p><div class="share-row"><button onclick="shareProduct(${p.id},'wa')">WhatsApp</button><button onclick="shareProduct(${p.id},'fb')">Facebook</button><button onclick="shareProduct(${p.id},'x')">X</button><button onclick="shareProduct(${p.id},'copy')">Salin Link</button></div><div class="qty"><button onclick="chgQty(-1)">-</button><b id="q">1</b><button onclick="chgQty(1)">+</button></div><br><button class="btn" onclick="addToCart()">Masukkan ke Keranjang</button>`;document.getElementById("modal").classList.add("open");} function moveSlide(d){let p=PRODUCTS.find(x=>x.id===curId);let n=(p.imgs&&p.imgs.length?p.imgs.length:1);curSlide=(curSlide+d+n)%n;goSlide(curSlide);} function goSlide(i){curSlide=i;let el=document.getElementById("slides");if(el)el.style.transform="translateX(-"+(i*100)+"%)";document.querySelectorAll(".dots i").forEach((d,ix)=>{d.className=ix==i?"on":"";});} function shareProduct(id,via){let pr=PRODUCTS.find(x=>x.id===id);let url=location.href.split("#")[0]+"#produk-"+id;let txt="Cek "+pr.name+" di Kripzz - "+rp(pr.price)+" - "+url;if(via=="wa")window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank");else if(via=="fb")window.open("https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(url),"_blank");else if(via=="x")window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent(txt),"_blank");else if(via=="copy"){navigator.clipboard.writeText(url);alert("Link produk tersalin!");}} function sharePage(via){let url=location.href.split("#")[0];let txt="Kripzz - Laper? Ngemil Dulu Aja, Yuk! Snack sehat harga anak kos. "+url;if(via=="wa")window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank");else if(via=="fb")window.open("https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(url),"_blank");else if(via=="x")window.open("https://twitter.com/intent/tweet?text="+encodeURIComponent(txt),"_blank");else if(via=="tg")window.open("https://t.me/share/url?url="+encodeURIComponent(url)+"&text="+encodeURIComponent(txt),"_blank");else if(via=="copy"){navigator.clipboard.writeText(url);alert("Link Kripzz tersalin!");}else if(via=="native"){if(navigator.share)navigator.share({title:document.title,text:txt,url:url});else{navigator.clipboard.writeText(url);alert("Link tersalin!");}}} function chgQty(d){curQty=Math.max(1,curQty+d);document.getElementById("q").textContent=curQty}
 function closeModal(){document.getElementById("modal").classList.remove("open")}
 function addToCart(){cart[curId]=(cart[curId]||0)+curQty;closeModal();renderCart()}
 function renderCart(){
@@ -192,8 +199,8 @@ function checkout(){
  let sub=items.reduce((s,[id,q])=>s+PRODUCTS.find(x=>x.id==id).price*q,0);
  let code=document.getElementById("promo").value.trim().toUpperCase(); let promo=PROMOS.find(x=>x.code===code && x.active); let disc=promo?Math.round(sub*promo.value/100):0;
  let msg="Halo Admin Kripzz, saya mau pesan:\n"+items.map(([id,q])=>{let p=PRODUCTS.find(x=>x.id==id);return `- ${p.name} x ${q} = ${rp(p.price*q)}`}).join("\n")+`\nSubtotal: ${rp(sub)}\nPromo ${code||"-"}: -${rp(disc)}\nTotal (belum ongkir): ${rp(sub-disc)}\nPengiriman: ${document.getElementById("ship").value}\nBayar: ${document.getElementById("pay").value}\nOngkir: konfirmasi admin di WA`;
- let contents=items.map(([id,q])=>{let pr=PRODUCTS.find(x=>x.id==id);return{id:String(pr.id),quantity:q,item_price:pr.price};}); let cname=items.map(([id,q])=>{let pr=PRODUCTS.find(x=>x.id==id);return pr.name+" x "+q;}).join(", "); try{fbq("track","InitiateCheckout",{content_ids:contents.map(c=>c.id),contents:contents,content_name:cname,content_type:"product",value:sub-disc,currency:"IDR"});}catch(e){} window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+ let contents=items.map(([id,q])=>{let pr=PRODUCTS.find(x=>x.id==id);return{id:String(pr.id),quantity:q,item_price:pr.price};}); let cname=items.map(([id,q])=>{let pr=PRODUCTS.find(x=>x.id==id);return pr.name+" x "+q;}).join(", "); try{let w=parseInt(localStorage.getItem('kripzz_wa')||'0')+1;localStorage.setItem('kripzz_wa',w);let ew=document.getElementById('countWA');if(ew){ew.textContent=w;document.getElementById('countWA2').textContent=w;}}catch(e){} try{fbq("track","InitiateCheckout",{content_ids:contents.map(c=>c.id),contents:contents,content_name:cname,content_type:"product",value:sub-disc,currency:"IDR"});}catch(e){} window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
 }
-let _vc=false;window.addEventListener('scroll',()=>{if(_vc)return;if((window.scrollY+window.innerHeight)>document.body.scrollHeight*0.5){_vc=true;try{fbq('track','ViewContent',{content_name:'Kripzz Landing Page',content_type:'product'});}catch(e){}}},{passive:true});renderProducts();renderCart();
+try{let v=parseInt(localStorage.getItem('kripzz_view')||'0')+1;localStorage.setItem('kripzz_view',v);let w=parseInt(localStorage.getItem('kripzz_wa')||'0');document.getElementById('countView').textContent=v;document.getElementById('countView2').textContent=v;document.getElementById('countWA').textContent=w;document.getElementById('countWA2').textContent=w;}catch(e){}let _vc=false;window.addEventListener('scroll',()=>{if(_vc)return;if((window.scrollY+window.innerHeight)>document.body.scrollHeight*0.5){_vc=true;try{fbq('track','ViewContent',{content_name:'Kripzz Landing Page',content_type:'product'});}catch(e){}}},{passive:true});renderProducts();renderCart();
 </script>
 </body></html>
