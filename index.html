@@ -15,7 +15,7 @@
   --font-judul: 'Sour Gummy', sans-serif;
   --font-teks: 'Nunito', sans-serif;
   --size-judul-hero: 48px;
-  --size-judul-hero-hp: 42px;
+  --size-judul-hero-hp: 50px;
   --size-judul-section: 35px;
   --size-subjudul: 24px;
   --size-teks: 16px;
@@ -25,15 +25,18 @@
   --warna-tombol-cta: #FF7A00;
   --warna-teks-tombol-cta: #FFFFFF;
   --font-tombol-cta: 'Sour Gummy', sans-serif;
-  --size-tombol-cta: 22px;
+  --size-tombol-cta: 20px;
   --size-pilihan: 18px;
   --size-totalan: 18px;
   --warna-bg-produk: #FFF7E6;
   --warna-bg-keranjang: #FFFFFF;
-  --jarak-totalan: 16px;
+  --size-harga: 18px; /* HARGA DI GRID PRODUK */
+  --size-harga-popup: 21px; /* HARGA DI POPUP PRODUK */
+  --warna-harga: #E85D04; /* WARNA HARGA */
+  --jarak-totalan: 17px;
   /* TEKS DESKRIPSI UMUM - semua paragraf deskripsi pakai ini */
   --font-deskripsi: 'Nunito', sans-serif;
-  --size-deskripsi: 23px;
+  --size-deskripsi: 18px;
   /* DESKRIPSI HOOK - teks pendek di bawah gambar hook */
   --font-deskripsi-hook: 'Nunito', sans-serif;
   --size-deskripsi-hook: 15px;
@@ -57,7 +60,7 @@ img{max-width:100%;border-radius:18px;display:block}
 .testi{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.testi figure{min-width:280px;scroll-snap-align:start;margin:0}.testi img{aspect-ratio:9/16;object-fit:cover}
 .products{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
 @media(max-width:700px){h1{font-size:var(--size-judul-hero-hp)}.grid2{grid-template-columns:1fr}.products{grid-template-columns:1fr 1fr}}
-.prod{border:1px solid #eee;border-radius:16px;overflow:hidden;cursor:pointer;background:#fff}.prod img{aspect-ratio:16/9;object-fit:cover;border-radius:0}.prod-body{padding:12px}.price{font-weight:800;color:#E85D04}
+.prod{border:1px solid #eee;border-radius:16px;overflow:hidden;cursor:pointer;background:#fff}.prod img{aspect-ratio:16/9;object-fit:cover;border-radius:0}.prod-body{padding:12px}.price{font-weight:800;color:var(--warna-harga);font-size:var(--size-harga)}.modal-box .price{font-size:var(--size-harga-popup)}
 .btn{background:var(--warna-tombol-cta);color:var(--warna-teks-tombol-cta);border:0;padding:16px 18px;border-radius:999px;font-weight:800;cursor:pointer;width:100%;font-family:var(--font-tombol-cta);font-size:var(--size-tombol-cta)}
 .btn2{background:#111;color:#fff;border:0;padding:10px 14px;border-radius:999px;cursor:pointer;font-family:var(--font-bubble);font-size:var(--size-bubble)}
 input,select{padding:12px;border:1px solid #ddd;border-radius:12px;width:100%;font-family:var(--font-teks)}
@@ -158,9 +161,9 @@ label{font-size:var(--size-pilihan);font-weight:700;display:block}
 // GANTI NOMOR WA ADMIN DI SINI
 const WA_NUMBER = "628XXXXXXXXX";
 // TAMBAH / EDIT PRODUK DI SINI - copy 1 baris ini
-<!-- DESKRIPSI: desc = short di grid (tetap). descLong = panjang di popup (bisa 500 baris, pakai \n untuk enter). Kalau descLong kosong / tidak ditulis, popup pakai desc saja. | SLIDING: imgs:[...] | VIDEO: youtube:"ID_VIDEO" -->
+<!-- DESKRIPSI: desc = short di grid. descLong = panjang di popup (500 baris, pakai \n untuk enter). Kalau descLong kosong, popup pakai desc. | SLIDING: imgs:[...] | VIDEO: youtube:"ID_VIDEO" -->
 const PRODUCTS = [
- {id:1,name:"Krupuk Bakso Mbok Biuk 100gr",price:22500,desc:"Gurih renyah, teman makan paling setia.",descLong:"Paling gurih renyah, paling setia nemenin kamu dimana aja.\n\nDibuat dari bakso pilihan, goreng kering sempurna jadi kriuknya tahan lama, tidak melempem.\n\nCocok untuk:\n- Teman makan nasi hangat\n- Camilan sore sambil nonton\n- Stok dapur anak kos\n\nCara simpan: simpan di wadah tertutup, jauh dari sinar matahari langsung.",img:"images/Mbokbiuk-krbakso-2_16-9.webp",imgs:["images/Mbokbiuk-krbakso-2_16-9.webp","images/hero-16x9.webp","images/pain-higienis.webp"],youtube:""},
+ {id:1,name:"Krupuk Mbok Biuk",price:15000,desc:"Krupuk gurih renyah, teman makan paling setia.",descLong:"Krupuk gurih renyah, teman makan paling setia.\n\nDibuat dari bahan pilihan, digoreng sampai kering sempurna jadi kriuknya tahan lama, tidak melempem.\n\nCocok untuk:\n- Teman makan nasi hangat\n- Camilan sore sambil nonton\n- Stok dapur anak kos",img:"images/hero-1x1.webp",imgs:["images/hero-1x1.webp","images/hero-16x9.webp","images/pain-higienis.webp"],youtube:""},
  {id:2,name:"Kripik Buah Nanas",price:18000,desc:"Manis asam segar dari nanas asli, kriuknya nagih.",img:"images/hero-16x9.webp"},
  {id:3,name:"Mac Cheese Pedas",price:16000,desc:"Makaroni pedas gurih, sekali coba langsung nagih.",img:"images/solusi-bayar.webp"},
  {id:4,name:"[NAMA PRODUK BARU]",price:0,desc:"[ISI DESKRIPSI SINGKAT]",img:"images/hero-1x1.webp"},
@@ -204,3 +207,4 @@ function checkout(){
 try{let v=parseInt(localStorage.getItem('kripzz_view')||'0')+1;localStorage.setItem('kripzz_view',v);let w=parseInt(localStorage.getItem('kripzz_wa')||'0');document.getElementById('countView').textContent=v;document.getElementById('countView2').textContent=v;document.getElementById('countWA').textContent=w;document.getElementById('countWA2').textContent=w;}catch(e){}let _vc=false;window.addEventListener('scroll',()=>{if(_vc)return;if((window.scrollY+window.innerHeight)>document.body.scrollHeight*0.5){_vc=true;try{fbq('track','ViewContent',{content_name:'Kripzz Landing Page',content_type:'product'});}catch(e){}}},{passive:true});renderProducts();renderCart();
 </script>
 </body></html>
+
