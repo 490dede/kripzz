@@ -1239,6 +1239,58 @@ setInterval(pasangCheckout818,800);pasangCheckout818();
 })();
 </script>
 
+
+<!-- ADD-ONLY V8.19: Pembeli selalu membaca data.json live dari GitHub. Ingatan browser (localStorage) hanya dipakai saat Dashboard pemilik terbuka. Kode lama tidak diubah/dihapus. -->
+<script>
+(function(){
+function dashboardTerbuka819(){var d=document.getElementById("dashboard");return d&&d.style.display!=="none"&&d.style.display!=="";}
+function gambarUlang819(){
+ try{renderHook();}catch(e){}
+ try{renderPain();}catch(e){}
+ try{renderSolusi();}catch(e){}
+ try{renderTesti();}catch(e){}
+ try{renderGrids();}catch(e){}
+ try{renderPromos();}catch(e){}
+ try{renderCart();}catch(e){}
+}
+function terapkanLive819(){
+ if(dashboardTerbuka819())return;
+ fetch("data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
+  if(dashboardTerbuka819())return;
+  if(d.PRODUCTS)PRODUCTS=d.PRODUCTS;
+  if(d.BANNERS)BANNERS=d.BANNERS;
+  if(d.PROMOS)PROMOS=d.PROMOS;
+  if(d.PAIN)PAIN=d.PAIN;
+  if(d.PAIN_META)PAIN_META=d.PAIN_META;
+  if(d.SOLUSI)SOLUSI=d.SOLUSI;
+  if(d.TESTI)TESTI=d.TESTI;
+  if(d.TESTI_META)TESTI_META=d.TESTI_META;
+  if(d.SET){var emailLama=SET.email;SET=Object.assign({},SET,d.SET);if(!SET.email)SET.email=emailLama;}
+  if(d.hookT)document.getElementById("hookTitle").textContent=d.hookT;
+  if(d.hookD)document.getElementById("hookDesc").textContent=d.hookD;
+  gambarUlang819();
+ }).catch(function(){});
+}
+var statusDash819=false;
+setInterval(function(){
+ var terbuka=dashboardTerbuka819();
+ if(terbuka&&!statusDash819){
+  /* Pemilik masuk Editor: pulihkan draft dari ingatan browser ini */
+  try{loadLocal();}catch(e){}
+  try{buildEditors();}catch(e){}
+  gambarUlang819();
+ }
+ if(!terbuka&&statusDash819){
+  /* Pemilik keluar Editor: pembeli kembali ke data live */
+  terapkanLive819();
+ }
+ statusDash819=terbuka;
+},700);
+setTimeout(terapkanLive819,900);
+setTimeout(terapkanLive819,2500);
+})();
+</script>
+
 </body></html>'};
 }
 window.downloadBagikan=function(){
