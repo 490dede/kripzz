@@ -1434,4 +1434,37 @@ try{
 setInterval(pindai823,1000);
 })();
 </script>
+<!-- ADD-ONLY V8.24: Rem keras anti-loop produk1.jpg. Error gambar cadangan diputus di capture sebelum handler lama jalan. Kode lama tidak diubah/dihapus, UI pembeli tidak berubah. -->
+<script>
+(function(){
+window.__VERSI_LP="8.24";
+var CADANGAN824="data:image/svg+xml;charset=utf-8,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#f3e9d7"/><text x="50%" y="50%" font-family="sans-serif" font-size="34" fill="#a08b6d" text-anchor="middle">Gambar belum ada</text></svg>');
+function berhenti824(img){
+  try{ img.onerror=null; img.removeAttribute("onerror"); }catch(e){}
+  if(img.getAttribute("src")!==CADANGAN824) img.src=CADANGAN824;
+}
+function isCadangan824(img){
+  return img&&img.tagName==="IMG"&&String(img.src).indexOf("images/produk1.jpg")>=0;
+}
+document.addEventListener("error",function(ev){
+  var img=ev.target;
+  if(!isCadangan824(img)) return;
+  var ei=parseInt(img.getAttribute("data-ei")||"99",10);
+  if(ei<4) return;
+  ev.stopPropagation();
+  if(ev.stopImmediatePropagation) ev.stopImmediatePropagation();
+  berhenti824(img);
+},true);
+function pindai824(){
+  document.querySelectorAll("img").forEach(function(img){
+    if(isCadangan824(img)&&img.complete&&img.naturalWidth===0){
+      var ei=parseInt(img.getAttribute("data-ei")||"99",10);
+      if(ei>=4) berhenti824(img);
+    }
+  });
+}
+pindai824();
+setInterval(pindai824,500);
+})();
+</script>
 </body></html>
