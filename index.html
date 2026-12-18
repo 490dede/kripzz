@@ -1155,7 +1155,91 @@ function stub817(it,isB){
  +'<meta property="og:url" content="'+base817()+'bagikan/'+file+'">'
  +'<meta property="og:image" content="'+esc817(img)+'">'
  +'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+esc817(img)+'">'
- +'<meta http-equiv="refresh" content="0;url='+tujuan+'"></head><body><script>location.replace("'+tujuan+'")<\/script></body></html>'};
+ +'<meta http-equiv="refresh" content="0;url='+tujuan+'"></head><body><script>location.replace("'+tujuan+'")<\/script>
+<!-- ADD-ONLY V8.18: (1) Pixel Meta sungguhan dari SET.pixel: PageView, ViewContent scroll, AddToCart, InitiateCheckout. (2) Webhook checkout untuk bahan CAPI Purchase di Make. (3) Pesan WA dienkode aman. (4) Alamat gambar dibersihkan dari spasi nyasar. Kode lama tidak diubah/dihapus. -->
+<script>
+(function(){
+function bersihPath818(p){return typeof p==="string"?p.trim().replace(/\s*\/\s*/g,"/"):p;}
+function bersihData818(){try{(PRODUCTS||[]).concat(BANNERS||[]).forEach(function(it){if(it.img)it.img=bersihPath818(it.img);if(it.imgs)it.imgs=it.imgs.map(bersihPath818);});}catch(e){}}
+setInterval(bersihData818,1500);
+var __dl818=null;
+setInterval(function(){if(typeof downloadData==="function"&&downloadData!==__dl818){var asli=downloadData;__dl818=function(){bersihData818();asli();};downloadData=__dl818;}},1000);
+/* ---- Pixel ---- */
+var pixelSiap818=false;
+function muatPixel818(){
+ if(pixelSiap818)return;
+ var id=(typeof SET!=="undefined"&&SET.pixel)?String(SET.pixel).trim():"";
+ if(!/^\d{5,}$/.test(id))return;
+ pixelSiap818=true;
+ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init',id);
+ fbq('track','PageView');
+ var el=document.getElementById("pixelStatus");if(el)el.textContent="Pixel Aktif ("+id+")";
+}
+setInterval(muatPixel818,800);muatPixel818();
+function track818(nama,data,eventId){try{if(window.fbq)fbq('track',nama,data||{},eventId?{eventID:eventId}:undefined);}catch(e){}}
+function isiKeranjang818(){return (typeof CART!=="undefined"?CART:[]).map(function(c){return{id:String(c.id),quantity:c.qty,item_price:c.harga};});}
+function total818(){return (typeof CART!=="undefined"?CART:[]).reduce(function(s,c){return s+c.harga*c.qty;},0);}
+/* ViewContent saat scroll mencapai SET.view % */
+var vcTerkirim818=false;
+window.addEventListener('scroll',function(){
+ if(vcTerkirim818||!pixelSiap818)return;
+ var persen=(typeof SET!=="undefined"&&SET.view)?+SET.view:50;
+ var maks=document.documentElement.scrollHeight-window.innerHeight;
+ if(maks>0&&(window.scrollY/maks*100)>=persen){vcTerkirim818=true;track818('ViewContent',{content_name:document.title,value:0,currency:'IDR'});}
+},{passive:true});
+/* AddToCart: dengarkan tombol Masukkan di modal */
+document.addEventListener('click',function(e){
+ if(e.target&&e.target.id==="mAdd"){
+  setTimeout(function(){
+   var c=(typeof CART!=="undefined"&&CART.length)?CART[CART.length-1]:null;
+   if(c)track818('AddToCart',{content_ids:[String(c.id)],content_name:c.nama,content_type:'product',contents:[{id:String(c.id),quantity:c.qty,item_price:c.harga}],value:c.harga*c.qty,currency:'IDR'});
+  },300);
+ }
+},true);
+/* ---- Checkout WA: pesan dienkode aman + InitiateCheckout + webhook ---- */
+function pasangCheckout818(){
+ var btn=document.getElementById("waBtn");if(!btn||btn.__v818)return;btn.__v818=true;
+ btn.onclick=function(){
+  var v=(typeof validateCart==="function")?validateCart():{ok:false};
+  if(!v.ok){
+   if(!v.nama)document.getElementById("eNama").textContent="Wajib diisi";
+   if(!v.lok)document.getElementById("eLokasi").textContent="Wajib diisi";
+   if(!v.kir)document.getElementById("eKirim").textContent="Pilih 1 dulu";
+   if(!v.bay)document.getElementById("eBayar").textContent="Pilih 1 dulu";
+   var first=document.getElementById(!v.nama?"fNama":!v.lok?"fLokasi":!v.kir?"fKirim":"fBayar");
+   if(first)first.scrollIntoView({behavior:"smooth",block:"center"});
+   return;
+  }
+  var sub=total818();
+  var kode=document.getElementById("fPromoKode").value.trim();
+  var cp=(typeof calcPromo==="function")?calcPromo(sub,kode,v.kir):{disc:0,freeOngkir:false};
+  var toko=(document.querySelector(".logo")?document.querySelector(".logo").textContent.trim():"Toko");
+  var baris=["Halo "+toko+"! Saya mau pesan:"];
+  CART.forEach(function(c){baris.push("- "+c.nama+(c.varian?" ("+c.varian+")":"")+" x "+c.qty+" = "+rp(c.harga*c.qty));});
+  baris.push("Subtotal: "+rp(sub));
+  baris.push("Promo ("+(kode||"Tanpa Promo")+"): -"+rp(cp.disc));
+  if(cp.freeOngkir)baris.push("Ongkir: GRATIS (Promo)");
+  baris.push("Total (belum ongkir): "+rp(sub-cp.disc));
+  baris.push("Nama: "+v.nama);
+  baris.push("Lokasi Pengiriman: "+v.lok);
+  baris.push("Pengiriman: "+v.kir);
+  baris.push("Pembayaran: "+v.bay);
+  var eventId="checkout-"+Date.now()+"-"+Math.random().toString(36).slice(2,8);
+  track818('InitiateCheckout',{content_ids:CART.map(function(c){return String(c.id);}),contents:isiKeranjang818(),content_type:'product',value:sub-cp.disc,currency:'IDR',num_items:CART.reduce(function(s,c){return s+c.qty;},0)},eventId);
+  var hook=(typeof SET!=="undefined"&&SET.webhook)?String(SET.webhook).trim():"";
+  if(/^https?:\/\//.test(hook)){
+   var payload=JSON.stringify({event:"InitiateCheckout",event_id:eventId,event_time:Math.floor(Date.now()/1000),value:sub-cp.disc,currency:"IDR",contents:isiKeranjang818(),nama:v.nama,lokasi:v.lok,pengiriman:v.kir,pembayaran:v.bay,promo:kode,url:location.href});
+   try{if(navigator.sendBeacon)navigator.sendBeacon(hook,new Blob([payload],{type:"text/plain"}));else fetch(hook,{method:"POST",body:payload,keepalive:true,mode:"no-cors"});}catch(e){}
+  }
+  window.open("https://wa.me/"+SET.wa+"?text="+encodeURIComponent(baris.join("\n")),"_blank");
+ };
+}
+setInterval(pasangCheckout818,800);pasangCheckout818();
+})();
+</script>
+
+</body></html>'};
 }
 window.downloadBagikan=function(){
  var files=[];
