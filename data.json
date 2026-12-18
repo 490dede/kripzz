@@ -93,11 +93,21 @@
       "harga": 29000,
       "coret": 39000,
       "singkat": "Paket hemat isi 3.",
-      "desk": "Paket hemat isi 3 snack pilihan.\n\nHemat, cocok buat stok kosan.\n\nChat Admin dulu kalau mau tanya isi paket.",
-      "img": "hero-1x1.webp",
+      "desk": "Paket hemat isi 3 snack pilihan.\nHemat, cocok buat stok kosan.\nChat Admin dulu kalau mau tanya isi paket \nhttps://maps.app.goo.gl/5Whd8Ldevr3NSDZHA?g_st=ac",
+      "img": "images/1000187406.jpg",
       "yt": "",
       "status": "Tersedia",
-      "label": "Paket Hemat"
+      "label": "Paket Hemat",
+      "imgs": [
+        "images/1000187406.jpg",
+        "images/1000187134.jpg",
+        "images/1000187133.jpg",
+        "images/1000187132.jpg",
+        "images/1000187131.jpg"
+      ],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     },
     {
       "id": 102,
