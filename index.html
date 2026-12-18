@@ -1155,7 +1155,28 @@ function stub817(it,isB){
  +'<meta property="og:url" content="'+base817()+'bagikan/'+file+'">'
  +'<meta property="og:image" content="'+esc817(img)+'">'
  +'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="'+esc817(img)+'">'
- +'<meta http-equiv="refresh" content="0;url='+tujuan+'"></head><body><script>location.replace("'+tujuan+'")<\/script>
+ +'<meta http-equiv="refresh" content="0;url='+tujuan+'"></head><body><script>location.replace("'+tujuan+'")<\/script></body></html>'};
+}
+window.downloadBagikan=function(){
+ var files=[];
+ (typeof PRODUCTS!=="undefined"?PRODUCTS:[]).forEach(function(p){files.push(stub817(p,false));});
+ (typeof BANNERS!=="undefined"?BANNERS:[]).forEach(function(b){files.push(stub817(b,true));});
+ if(!files.length){alert("Data produk/banner belum terbaca.");return;}
+ files.forEach(function(f,i){setTimeout(function(){dlBlob(f.name,new Blob([f.isi],{type:"text/html"}));},i*700);});
+ alert("File bagikan terdownload ("+files.length+" file: produk-1.html dst, banner-101.html dst). Upload Replace file yang produknya berubah ke folder bagikan/ di GitHub. data.json dan gambar TIDAK perlu di-upload ulang untuk ini.");
+};
+function pasang817(){
+ var btn=document.querySelector('button[onclick="downloadPendingImages()"]');
+ if(!btn||document.getElementById("btnBagikan817"))return;
+ var b=document.createElement("button");b.id="btnBagikan817";b.className="btn";b.style.margin="6px 0 0 6px";
+ b.textContent="Download File Bagikan";b.onclick=function(){downloadBagikan();};
+ btn.parentNode.insertBefore(b,btn.nextSibling);
+}
+setInterval(pasang817,800);pasang817();
+})();
+</script>
+
+
 <!-- ADD-ONLY V8.18: (1) Pixel Meta sungguhan dari SET.pixel: PageView, ViewContent scroll, AddToCart, InitiateCheckout. (2) Webhook checkout untuk bahan CAPI Purchase di Make. (3) Pesan WA dienkode aman. (4) Alamat gambar dibersihkan dari spasi nyasar. Kode lama tidak diubah/dihapus. -->
 <script>
 (function(){
@@ -1327,24 +1348,48 @@ setInterval(function(){
 })();
 </script>
 
-</body></html>'};
+
+
+<!-- ADD-ONLY V8.21: Download data.json selalu mengambil isi kolom Setting yang sedang tampil. -->
+<script>
+(function(){
+function sinkronKolom821(){
+ var peta=[["wa","sWA"],["pixel","sPixel"],["webhook","sWebhook"],["yt","sYT"],["email","sEmail"]];
+ peta.forEach(function(p){var el=document.getElementById(p[1]);if(el&&el.value&&String(el.value).trim()!=="")SET[p[0]]=String(el.value).trim();});
+ var sv=document.getElementById("sView");if(sv&&sv.value)SET.view=+sv.value||SET.view;
 }
-window.downloadBagikan=function(){
- var files=[];
- (typeof PRODUCTS!=="undefined"?PRODUCTS:[]).forEach(function(p){files.push(stub817(p,false));});
- (typeof BANNERS!=="undefined"?BANNERS:[]).forEach(function(b){files.push(stub817(b,true));});
- if(!files.length){alert("Data produk/banner belum terbaca.");return;}
- files.forEach(function(f,i){setTimeout(function(){dlBlob(f.name,new Blob([f.isi],{type:"text/html"}));},i*700);});
- alert("File bagikan terdownload ("+files.length+" file: produk-1.html dst, banner-101.html dst). Upload Replace file yang produknya berubah ke folder bagikan/ di GitHub. data.json dan gambar TIDAK perlu di-upload ulang untuk ini.");
-};
-function pasang817(){
- var btn=document.querySelector('button[onclick="downloadPendingImages()"]');
- if(!btn||document.getElementById("btnBagikan817"))return;
- var b=document.createElement("button");b.id="btnBagikan817";b.className="btn";b.style.margin="6px 0 0 6px";
- b.textContent="Download File Bagikan";b.onclick=function(){downloadBagikan();};
- btn.parentNode.insertBefore(b,btn.nextSibling);
-}
-setInterval(pasang817,800);pasang817();
+var __snap821=null;
+setInterval(function(){
+ if(typeof dataSnapshot==="function"&&dataSnapshot!==__snap821){var asli=dataSnapshot;__snap821=function(){sinkronKolom821();return asli();};dataSnapshot=__snap821;}
+},800);
+})();
+</script>
+<!-- ADD-ONLY V8.22: Penanda versi + Editor dipaksa sinkron ke data live tiap Dashboard terbuka. -->
+<script>
+(function(){
+window.__VERSI_LP="8.22";
+function dash822(){var d=document.getElementById("dashboard");return d&&d.style.display!=="none"&&d.style.display!=="";}
+var sudah822=false;
+setInterval(function(){
+ if(dash822()&&!sudah822){
+  sudah822=true;
+  fetch("data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
+   if(d.PRODUCTS)PRODUCTS=d.PRODUCTS;
+   if(d.BANNERS)BANNERS=d.BANNERS;
+   if(d.PROMOS)PROMOS=d.PROMOS;
+   if(d.PAIN)PAIN=d.PAIN;
+   if(d.SOLUSI)SOLUSI=d.SOLUSI;
+   if(d.TESTI)TESTI=d.TESTI;
+   if(d.SET){var em=SET.email;SET=Object.assign({},SET,d.SET);if(!SET.email)SET.email=em;}
+   if(d.hookT)document.getElementById("hookTitle").textContent=d.hookT;
+   if(d.hookD)document.getElementById("hookDesc").textContent=d.hookD;
+   try{buildEditors();}catch(e){}
+   [["wa","sWA"],["pixel","sPixel"],["webhook","sWebhook"],["yt","sYT"],["view","sView"],["email","sEmail"]].forEach(function(p){var el=document.getElementById(p[1]);if(el&&SET[p[0]]!==undefined&&SET[p[0]]!==null)el.value=SET[p[0]];});
+   try{renderGrids();renderPromos();renderCart();}catch(e){}
+  }).catch(function(){});
+ }
+ if(!dash822())sudah822=false;
+},600);
 })();
 </script>
 
