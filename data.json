@@ -39,7 +39,11 @@
       "desk": "Kripik pisang manis legit.\n\nManisnya pas, tidak eneg.\n\nChat Admin dulu kalau mau tanya rasa.",
       "img": "images/produk2.jpg",
       "yt": "",
-      "status": "Tersedia"
+      "status": "Sembunyikan",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     },
     {
       "id": 3,
@@ -50,7 +54,11 @@
       "desk": "Kripik tempe gurih.\n\nProteinnya dapet, ngemilnya enak.",
       "img": "images/produk3.jpg",
       "yt": "",
-      "status": "Tersedia"
+      "status": "Sembunyikan",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     },
     {
       "id": 4,
@@ -61,7 +69,11 @@
       "desk": "Keripik ubi ungu.\n\nWarnanya cantik, rasanya manis alami.",
       "img": "images/produk4.jpg",
       "yt": "",
-      "status": "Tersedia"
+      "status": "Sembunyikan",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     },
     {
       "id": 5,
@@ -72,7 +84,11 @@
       "desk": "Kripik kentang balado pedas.\n\nBuat yang suka pedas, ini wajib coba.",
       "img": "images/produk5.jpg",
       "yt": "",
-      "status": "Tersedia"
+      "status": "Sembunyikan",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     },
     {
       "id": 6,
@@ -83,7 +99,11 @@
       "desk": "Makaroni pedas kriuk-kriuk.\n\nLevel pedasnya bikin nagih.",
       "img": "images/produk6.jpg",
       "yt": "",
-      "status": "Tersedia"
+      "status": "Sembunyikan",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     }
   ],
   "BANNERS": [
@@ -118,8 +138,12 @@
       "desk": "Kripik lumba renyah gurih.\n\nStok terbatas, buruan.",
       "img": "hero-16x9.webp",
       "yt": "",
-      "status": "Tersedia",
-      "label": "Best Seller"
+      "status": "Sembunyikan",
+      "label": "Best Seller",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     },
     {
       "id": 103,
@@ -130,8 +154,12 @@
       "desk": "Bundle snack sehat.\n\nRendah gula, tetap enak.",
       "img": "images/banner3.jpg",
       "yt": "",
-      "status": "Tersedia",
-      "label": "Sehat"
+      "status": "Sembunyikan",
+      "label": "Sehat",
+      "imgs": [],
+      "varianAktif": false,
+      "varianTipe": "warna",
+      "varian": []
     }
   ],
   "PROMOS": [
