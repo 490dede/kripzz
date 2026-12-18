@@ -1291,6 +1291,42 @@ setTimeout(terapkanLive819,2500);
 })();
 </script>
 
+
+<!-- ADD-ONLY V8.20: Editor selalu dibuka dari data.json live (produk, banner, setting). Draft lama di ingatan browser perangkat lain tidak menimpa Editor. Kode lama tidak diubah/dihapus. -->
+<script>
+(function(){
+function dashboardTerbuka820(){var d=document.getElementById("dashboard");return d&&d.style.display!=="none"&&d.style.display!=="";}
+function terapkanLiveKeEditor820(){
+ fetch("data.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){
+  if(!dashboardTerbuka820())return;
+  if(d.PRODUCTS)PRODUCTS=d.PRODUCTS;
+  if(d.BANNERS)BANNERS=d.BANNERS;
+  if(d.PROMOS)PROMOS=d.PROMOS;
+  if(d.PAIN)PAIN=d.PAIN;
+  if(d.PAIN_META)PAIN_META=d.PAIN_META;
+  if(d.SOLUSI)SOLUSI=d.SOLUSI;
+  if(d.TESTI)TESTI=d.TESTI;
+  if(d.TESTI_META)TESTI_META=d.TESTI_META;
+  if(d.SET){var emailLama=SET.email;SET=Object.assign({},SET,d.SET);if(!SET.email)SET.email=emailLama;}
+  if(d.hookT)document.getElementById("hookTitle").textContent=d.hookT;
+  if(d.hookD)document.getElementById("hookDesc").textContent=d.hookD;
+  try{buildEditors();}catch(e){}
+  try{renderHook();renderPain();renderSolusi();renderTesti();renderGrids();renderPromos();renderCart();}catch(e){}
+  var peta=[["wa","sWA"],["pixel","sPixel"],["webhook","sWebhook"],["yt","sYT"],["view","sView"],["email","sEmail"]];
+  peta.forEach(function(p){var el=document.getElementById(p[1]);if(el&&SET[p[0]]!==undefined&&SET[p[0]]!==null)el.value=SET[p[0]];});
+  var st=document.getElementById("pixelStatus");
+  if(st)st.textContent=SET.pixel?("Pixel Aktif ("+SET.pixel+")"):"Pixel Belum Diisi";
+ }).catch(function(){});
+}
+var statusDash820=false;
+setInterval(function(){
+ var terbuka=dashboardTerbuka820();
+ if(terbuka&&!statusDash820){setTimeout(terapkanLiveKeEditor820,300);setTimeout(terapkanLiveKeEditor820,1200);}
+ statusDash820=terbuka;
+},600);
+})();
+</script>
+
 </body></html>'};
 }
 window.downloadBagikan=function(){
